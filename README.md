@@ -21,7 +21,7 @@ Veloura is a premium luxury perfume e-commerce platform that offers a seamless s
 1. Clone the repository
 2. Import database from `backend/sql/database.sql`
 3. Update database credentials in `backend/config/database.php`
-4. Open browser: `http://localhost/veloura/`
+4. Open browser: `https://veloura.infinityfree.me/`
 
 ## Login Credentials
 | Role | Email | Password |
